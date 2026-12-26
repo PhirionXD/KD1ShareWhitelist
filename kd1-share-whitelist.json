@@ -16,6 +16,9 @@
       "r1v8"
     ]
   },
+  "235a0395-566c-46d6-a068-108c47fb138c": {
+    "name": "5dts"
+  },
   "dced6b12-73c5-4663-91c4-08b3ccd9ace0": {
     "name": "Woutieren",
     "modules": [
@@ -25,7 +28,10 @@
     ]
   },
   "46f62e08-c3f3-427d-807e-10a1a18c4a99": {
-    "name": "_Bastiqz"
+    "name": "_Bastiqz",
+    "modules": [
+      "k7m2"
+    ]
   },
   "2e11dacc-a313-4c0e-910f-d9dcb94e41d6": {
     "name": "BestInCom",
@@ -83,8 +89,5 @@
       "r1v8",
       "w3q6"
     ]
-  },
-  "235a0395-566c-46d6-a068-108c47fb138c": {
-    "name": "5dts"
   }
 }
